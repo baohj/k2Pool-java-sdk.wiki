@@ -1,4 +1,4 @@
-##sdk使用教程：https://github.com/baohj/k2Pool-java-sdk
+## k2Pool-java-sdk 使用教程：https://github.com/baohj/k2Pool-java-sdk
 
 ## 获取token
 
