@@ -1,3 +1,5 @@
+##sdk使用教程：https://github.com/baohj/k2Pool-java-sdk
+
 ## 获取token
 
 **接口地址** `/user-server/k2Pool/getToken`
